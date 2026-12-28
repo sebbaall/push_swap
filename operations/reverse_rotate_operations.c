@@ -6,7 +6,7 @@
 /*   By: sabahmad <sabahmad@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 14:45:21 by sabahmad          #+#    #+#             */
-/*   Updated: 2026/12/28 12:00:44 by sabahmad         ###   ########.fr       */
+/*   Updated: 2026/12/28 14:33:15 by sabahmad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -54,7 +54,12 @@ void rrb(t_stack **b, t_bench *bench)
 
 void  rrr(t_stack **a, t_stack **b, t_bench *bench)
 {
-  if (reverse_rotate(a), reverse_rotate(b))
+  int rotate_a;
+  int rotate_b;
+
+  rotate_a = reverse_rotate(a);
+  rotate_b = reverse_rotate(b);
+  if (rotate_a || rotate_b)
   {
     bench->rra++;
     ft_printf("%s\n", "rra");

@@ -6,7 +6,7 @@
 /*   By: sabahmad <sabahmad@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 11:05:01 by sabahmad          #+#    #+#             */
-/*   Updated: 2026/12/28 11:58:52 by sabahmad         ###   ########.fr       */
+/*   Updated: 2026/12/28 14:30:32 by sabahmad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,7 +46,13 @@ void  sb(t_stack **b, t_bench *bench)
 
 void  ss(t_stack **a, t_stack **b, t_bench *bench)
 {
-  if (ft_swap(a), ft_swap(b))
+  int swap_a;
+  int swap_b;
+
+  swap_a = ft_swap(a);
+  swap_b = ft_swap(b);
+  
+  if (swap_a || swap_b)
   {
     bench->ss++;
     ft_printf("%s\n", "ss\n");
