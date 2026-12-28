@@ -6,7 +6,7 @@
 /*   By: sabahmad <sabahmad@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 19:13:27 by sabahmad          #+#    #+#             */
-/*   Updated: 2026/12/17 19:13:46 by sabahmad         ###   ########.fr       */
+/*   Updated: 2026/12/26 14:56:57 by sabahmad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,8 @@
 
 void sort_two(t_stack **a)
 {
+  if (!a || !*a || !(*a)->next)
+    return ;
 	if ((*a)->value > (*a)->next->value)
 		sa(a);
 }

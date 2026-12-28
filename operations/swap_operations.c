@@ -6,7 +6,7 @@
 /*   By: sabahmad <sabahmad@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 11:05:01 by sabahmad          #+#    #+#             */
-/*   Updated: 2026/12/17 19:11:30 by sabahmad         ###   ########.fr       */
+/*   Updated: 2026/12/28 11:58:52 by sabahmad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,18 +26,29 @@ static int ft_swap(t_stack **stack)
   return (1);
 }
 
-void  sa(t_stack **a)
+void  sa(t_stack **a, t_bench *bench)
 {
-  ft_swap(a);
+  if (ft_swap(a))
+  {
+    bench->sa++;
+    ft_printf("%s\n", "sa");
+  }
 }
 
-void  sb(t_stack **b)
+void  sb(t_stack **b, t_bench *bench)
 {
-  ft_swap(b);
+  if (ft_swap(b))
+  {
+    bench->sb++;
+    ft_printf("%s\n", "sb");
+  }
 }
 
-void  ss(t_stack **a, t_stack **b)
+void  ss(t_stack **a, t_stack **b, t_bench *bench)
 {
-  ft_swap(a);
-  ft_swap(b);
+  if (ft_swap(a), ft_swap(b))
+  {
+    bench->ss++;
+    ft_printf("%s\n", "ss\n");
+  }
 }

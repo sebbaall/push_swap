@@ -6,7 +6,7 @@
 /*   By: sabahmad <sabahmad@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 10:43:15 by sabahmad          #+#    #+#             */
-/*   Updated: 2026/12/26 14:27:04 by sabahmad         ###   ########.fr       */
+/*   Updated: 2026/12/28 11:40:54 by sabahmad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,7 @@
 #ifndef PUSH_SWAP_H
 # define PUSH_SWAP_H
 
+#include "ft_printf/ft_printf.h"
 # include <unistd.h>
 # include <stdlib.h>
 # include <stddef.h>
@@ -24,38 +25,47 @@ typedef struct s_stack
 	struct s_stack	*next;
 }	t_stack;
 
-// Operations
-void	pa(t_stack **a, t_stack **b);
-void	pb(t_stack **a, t_stack **b);
-void	sa(t_stack **a);
-void	sb(t_stack **b);
-void	ss(t_stack **a, t_stack **b);
-void	ra(t_stack **a);
-void	rb(t_stack **b);
-void	rr(t_stack **a, t_stack **b);
-void	rra(t_stack **a);
-void	rrb(t_stack **b);
-void	rrr(t_stack **a, t_stack **b);
+typedef struct s_bench
+{
+  int sa;
+  int sb;
+  int ss;
+  int pa;
+  int pb;
+  int ra;
+  int rb;
+  int rr;
+  int rra;
+  int rrb;
+  int rrr;
+} t_bench;
 
-// Simple Sort
+/* Operations */
+void	pa(t_stack **a, t_stack **b, t_bench *bench);
+void	pb(t_stack **a, t_stack **b, t_bench *bench);
+void	sa(t_stack **a, t_bench *bench);
+void	sb(t_stack **b, t_bench *bench);
+void	ss(t_stack **a, t_stack **b, t_bench *bench);
+void	ra(t_stack **a, t_bench *bench);
+void	rb(t_stack **b, t_bench *bench);
+void	rr(t_stack **a, t_stack **b, t_bench *bench);
+void	rra(t_stack **a, t_bench *bench);
+void	rrb(t_stack **b, t_bench *bench);
+void	rrr(t_stack **a, t_stack **b, t_bench *bench);
+
+/* Simple Sort */
 void	sort_two(t_stack **a);
 void	sort_three(t_stack **a);
 void	sort_four(t_stack **a, t_stack **b);
 void	sort_five(t_stack **a, t_stack **b);
 void	sort_small(t_stack **a, t_stack **b);
 
-// Complex Sort - Radix
+/* Complex Sort - Radix */
 void  radix_sort(t_stack **a, t_stack **b);
 
-// Complex utils
-int stack_size(t_stack *stack);
-
-// Sort Utils
+/* Sort Utils */
 int	min_position(t_stack *stack);
 void	push_min_to_b(t_stack **a, t_stack **b);
-
-// Utils
-char	**ft_split(char *str);
 t_stack	*ft_lstlast(t_stack *stack);
 int	ft_lstsize(t_stack *lst);
 

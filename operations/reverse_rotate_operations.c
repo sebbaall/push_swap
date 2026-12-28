@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   reverseRotate_operations.c                         :+:      :+:    :+:   */
+/*   reverse_rotate_operations.c                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: sabahmad <sabahmad@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 14:45:21 by sabahmad          #+#    #+#             */
-/*   Updated: 2026/12/17 19:11:52 by sabahmad         ###   ########.fr       */
+/*   Updated: 2026/12/28 12:00:44 by sabahmad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,19 +34,30 @@ static int reverse_rotate(t_stack **stack)
   return 1;
 }
 
-void  rra(t_stack **a)
+void  rra(t_stack **a, t_bench *bench)
 {
-  reverse_rotate(a);
+  if (reverse_rotate(a))
+  {
+    bench->rra++;
+    ft_printf("%s\n", "rra");
+  }
 }
 
-void rrb(t_stack **b)
+void rrb(t_stack **b, t_bench *bench)
 {
-  reverse_rotate(b);
+  if (reverse_rotate(b))
+  {
+    bench->rrb++;
+    ft_printf("%s\n", "rrb");
+  }
 }
 
-void  rrr(t_stack **a, t_stack **b)
+void  rrr(t_stack **a, t_stack **b, t_bench *bench)
 {
-  reverse_rotate(a);
-  reverse_rotate(b);
+  if (reverse_rotate(a), reverse_rotate(b))
+  {
+    bench->rra++;
+    ft_printf("%s\n", "rra");
+  }
 
 }

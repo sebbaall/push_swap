@@ -1,4 +1,18 @@
-static int min_position(t_stack *stack)
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   sort_five.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: sabahmad <sabahmad@learner.42.tech>        +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/26 14:33:24 by sabahmad          #+#    #+#             */
+/*   Updated: 2026/12/26 14:35:54 by sabahmad         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "../../push_swap.h"
+
+int min_position(t_stack *stack)
 {
 	int min;
 	int position;

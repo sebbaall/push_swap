@@ -6,7 +6,7 @@
 /*   By: sabahmad <sabahmad@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 14:18:18 by sabahmad          #+#    #+#             */
-/*   Updated: 2026/12/17 19:10:45 by sabahmad         ###   ########.fr       */
+/*   Updated: 2026/12/28 12:10:58 by sabahmad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,18 +29,29 @@ static int  ft_rotate(t_stack **stack)
   return 1;
 }
 
-void  ra(t_stack **a)
+void  ra(t_stack **a, t_bench *bench)
 {
-  ft_rotate(a);
+  if (ft_rotate(a))
+  {
+    bench->ra++;
+    ft_printf("%s\n", "ra");
+  }
 }
 
-void rb(t_stack **b)
+void rb(t_stack **b, t_bench *bench)
 {
-  ft_rotate(b);
+  if (ft_rotate(b))
+  {
+    bench->rb++;
+    ft_printf("%s\n", "rb");
+  }
 }
 
-void  rr(t_stack **a, t_stack **b)
+void  rr(t_stack **a, t_stack **b, t_bench *bench)
 {
-  ft_rotate(a);
-  ft_rotate(b);
+  if (ft_rotate(a), ft_rotate(b))
+  {
+    bench->rr++;
+    ft_printf("%s\n", "rr");
+  }
 }
