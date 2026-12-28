@@ -6,7 +6,7 @@
 /*   By: sabahmad <sabahmad@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 10:43:15 by sabahmad          #+#    #+#             */
-/*   Updated: 2026/12/28 11:40:54 by sabahmad         ###   ########.fr       */
+/*   Updated: 2026/12/28 14:35:03 by sabahmad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -68,5 +68,8 @@ int	min_position(t_stack *stack);
 void	push_min_to_b(t_stack **a, t_stack **b);
 t_stack	*ft_lstlast(t_stack *stack);
 int	ft_lstsize(t_stack *lst);
+
+/* bench */
+void bench_init(t_bench *bench);
 
 #endif
