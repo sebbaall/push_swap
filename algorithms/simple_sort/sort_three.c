@@ -6,11 +6,11 @@
 /*   By: sabahmad <sabahmad@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/02 19:43:15 by sabahmad          #+#    #+#             */
-/*   Updated: 2026/12/26 14:37:04 by sabahmad         ###   ########.fr       */
+/*   Updated: 2026/12/02 20:21:21 by sabahmad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../../push_swap.h"
+#include "../push_swap.h"
 
 static int is_sorted(t_stack *stack)
 {

@@ -6,7 +6,7 @@
 /*   By: sabahmad <sabahmad@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 10:43:15 by sabahmad          #+#    #+#             */
-/*   Updated: 2026/12/26 14:42:18 by sabahmad         ###   ########.fr       */
+/*   Updated: 2026/12/26 14:27:04 by sabahmad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,9 +47,15 @@ void	sort_small(t_stack **a, t_stack **b);
 // Complex Sort - Radix
 void  radix_sort(t_stack **a, t_stack **b);
 
+// Complex utils
+int stack_size(t_stack *stack);
+
 // Sort Utils
 int	min_position(t_stack *stack);
 void	push_min_to_b(t_stack **a, t_stack **b);
+
+// Utils
+char	**ft_split(char *str);
 t_stack	*ft_lstlast(t_stack *stack);
 int	ft_lstsize(t_stack *lst);
 

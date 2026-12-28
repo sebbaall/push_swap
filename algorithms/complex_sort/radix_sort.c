@@ -6,7 +6,7 @@
 /*   By: sabahmad <sabahmad@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/26 13:59:28 by sabahmad          #+#    #+#             */
-/*   Updated: 2026/12/26 14:39:14 by sabahmad         ###   ########.fr       */
+/*   Updated: 2026/12/26 14:23:32 by sabahmad         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -54,7 +54,7 @@ void  radix_sort(t_stack **a, t_stack **b)
   int size;
 
   bit = 0;
-  size = ft_lstsize(*a);
+  size = stack_size(*a);
   max_bit = max_bits(*a);
   while (bit < max_bit)
   {
